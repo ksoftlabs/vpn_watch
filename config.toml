@@ -1,0 +1,14 @@
+check_every_seconds = 2
+bad_checks_before_warning = 2
+snooze_minutes = 15
+
+message = "VPN not connected"
+tint_colour = "#D32F2F"
+tint_opacity = 0.1          # 0 is invisible, 1 is solid
+
+# Only used to ask the system for a route. Nothing is sent to it.
+route_target = "1.1.1.1"
+
+# Adapters that count as a VPN. Anything else triggers the warning.
+mac_vpn_prefixes = ["utun", "ipsec", "ppp"]
+windows_vpn_words = ["wireguard", "wintun", "tap-", "openvpn", "vpn"]
